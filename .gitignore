@@ -1,0 +1,6 @@
+# .gitignore
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env  # API 키나 비밀번호가 들어있는 파일이 있다면 반드시 추가!
